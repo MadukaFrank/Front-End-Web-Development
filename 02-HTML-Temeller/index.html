@@ -2,90 +2,51 @@
 <html lang="tr">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>WEB'in Temel Dili: HTML</title>
   </head>
 
   <body>
-    <!--
-        <h1>WEB'in Temel Dili: HTML</h1>
-        <h2>WEB'in Temel Dili: HTML</h2>
-        <h3>WEB'in Temel Dili: HTML</h3>
-        <h4>WEB'in Temel Dili: HTML</h4>
-        <h5>WEB'in Temel Dili: HTML</h5>
-        <h6>WEB'in Temel Dili: HTML</h6>
-        -->
-
-    <!-- 
-            <h1> Elementini, HTML dosyası içerisinde yalnızca bir kere kullanmak en doğru uygulama şeklidir. 
-            Bu, keskin bir kural değildir ancak uygun ve beklenen kod düzenidir.
-        -->
-
-    <!--
-            Aşağıdaki ilk paragrafda, Halim Can Ocaklı ismini kalınlaştırmak için <b> elementini kullanmıştık.
-            Ancak, HTML5 ile birlikte <strong> elementinin kullanımı tavsiye edildi. Çünkü <b> elementi, kelime
-            anlamı olarak hiçbir şey ifade etmezken, <strong> elementi kelime anlamı olarak "güçlü" manasında gelmektedir
-            ve gelişticinin kolay kodlamasını sağlamaktadır. bkzç Semantik HTML.
-
-            Bununla birlikte, belirli bir kelimeyi ya da harfi, italik olacak şekilde yazmak için önceden <i> elementi
-            kullanılırken, HTML5 ile birlite <em> elementi kullanılmaya başlandı. <em> elementi, "emphasis" kelimesinin
-            kısaltılmış halidir.
-        -->
-
     <h1>📘 KOD DERGİSİ</h1>
 
     <header>
-      <nav class="crumbs">
+      <nav class="crumbs" aria-label="Site Navigation">
         <a href="blog.html">Blog</a>
         <a href="challenge.html">Challenges</a>
         <a href="flexbox.html">Flexbox</a>
         <a href="css_grid.html">CSS Grid</a>
-        <a href="#">Empty Link</a>
       </nav>
     </header>
 
     <article>
       <header>
         <p>
-          Bu yazı, <strong>Halim Can Ocaklı</strong> tarafından, 17.03.2023
-          tarihinde <mark>aaaa</mark> yayınlandı.
+          Bu yazı, <strong>Halim Can Ocaklı</strong> tarafından,
+          <time datetime="2023-03-17">17.03.2023</time>
+          tarihinde yayınlandı.
         </p>
 
         <h2>WEB'in Temel Dili: HTML</h2>
 
-        <p>
-          <img
-            src="img/official.jpg"
-            alt="İçerik yazarının fotoğrafı."
-            width="100"
-            height="100"
-          />
-        </p>
+        <img
+          src="img/official.jpg"
+          alt="İçerik yazarının fotoğrafı"
+          width="100"
+          height="100"
+        />
 
-        <!-- Kullandığımız elementleri tanımlamak için nitelikler kullanılır. "src" niteliği bunlardan biridir ve görsel adresini belirterek <img> elementini tanımlar. -->
-
-        <!-- 
-                    <img> elementini tanımlayan bir diğer nitelik ise "alt" niteliğidir. "alt": Alternative Text, görselin içeriğini açıklamamızı sağlar. 
-                    Böylece arama motorları, WEB sayfası üzerindeki görsellerin hangi anlamı taşıdığı bilgisine sahip olabilir. Bu sayede, geliştirdiğiniz
-                    WEB sitesini kullanan görme engelli bireyler, sitenin okuma modunu aktif ettiklerinde, görsele atadığınız açıklamanın sesli anlatımına 
-                    erişebilirler. Ayrıca, herhangi bir şekilde görselin yüklenememesi durumunda, görselin açıklaması sayfa üzerinde gösterilecektir.
-                -->
-
-        <!--"width" ve "height" nitelikleri, <img> etiketi ile yüklenen görselin boyutlarını ayarlamamızı sağlar. -->
-
-        <p>
-          <img
-            src="img/post-img.jpg"
-            alt="Derleyici ekranında görünen HTML ve CSS kodları"
-            width="500"
-            height="200"
-          />
-        </p>
+        <img
+          src="img/post-img.jpg"
+          alt="HTML ve CSS kodlarının göründüğü derleyici ekranı"
+          width="500"
+          height="200"
+        />
       </header>
 
       <p>
-        Tüm modern WEB siteleri ve WEB uygulamaları üç <em>temel</em> teknoloji
-        kullanılarak oluşturulur: HTML, CSS ve JavaScript. Bunlar WEB'in
-        dilleridir.
+        Tüm modern WEB siteleri ve WEB uygulamaları üç
+        <em>temel</em> teknoloji kullanılarak oluşturulur: HTML, CSS ve
+        JavaScript.
       </p>
 
       <p>
@@ -94,67 +55,40 @@
       </p>
 
       <h3>HTML Nedir?</h3>
+
       <p>
         HTML, <strong>H</strong>yper<strong>T</strong>ext
-        <strong>M</strong>arkup <strong>L</strong>anguage (<em
-          >Bağlantılı Metin İşaretleme Dili</em
-        >) anlamına gelir. Web geliştiricilerinin bir web sayfasının içeriğini
-        yapılandırmak ve tanımlamak için kullandıkları bir biçimlendirme dilidir
-        (bir programlama dili değildir). HTML, farklı içerik türlerini
-        tanımlayan öğelerden oluşur: paragraflar, bağlantılar, başlıklar,
-        resimler, videolar, vb. WEB tarayıcıları HTML'yi anlar ve HTML kodunu
-        web siteleri olarak işler.
+        <strong>M</strong>arkup <strong>L</strong>anguage
+        (<em>Bağlantılı Metin İşaretleme Dili</em>) anlamına gelir.
       </p>
 
-      <p>
-        HTML, farklı içerik türlerini tanımlayan şu öğelerden oluşur:
-        paragraflar, bağlantılar, başlıklar, resimler, videolar, vb. WEB
-        tarayıcıları, HTML'i anlar ve HTML kodunu WEB siteleri haline getirecek
-        şekilde işler.
-      </p>
-
-      <p>HTML'de herbir element 3 bölümden oluşur:</p>
-
-      <!-- HTML'de sıralı bir liste oluşturmak için <ol> etiketinden fadalanılır. "ol": Ordered List (Sıralı Liste) [PARENT] -->
-      <!--Liste elemanlarını meydana getirmek için <li> etiketi kullanılur. "li": List İtem (Liste Elemanı) [CHILD] -->
+      <p>HTML'de her bir element 3 bölümden oluşur:</p>
 
       <ol>
         <li>Açılış Etiketi</li>
         <li>Kapanış Etiketi</li>
-        <li>Ana Element</li>
+        <li>İçerik</li>
       </ol>
-
-      <!-- HTML'de, kullanıcıyı farklı bir sayfaya yönlendimek için <a> etiketi kullanılır. "a": Anchor: Bağlayıcı -->
-      <!-- <a> etiketi, "href" niteliğine sahiptir. Bu nitelik sayesinde, text ile bağlanacak sayfanan URL bilgisi alınır. Böylece bir HyperText yaratılır. -->
-      <!-- <a> etiketi aynı zamanda "target" niteliğine de sahiptir. Bu nitelik sayesinde, bağlantıya tıklandığında yeni sekmede işlem yapılır.-->
 
       <p>
         <a
           href="https://developer.mozilla.org/en-US/docs/Web/HTML"
           target="_blank"
-          >MDN Web Dokümanları</a
+          rel="noopener noreferrer"
         >
+          MDN Web Dokümanları
+        </a>
         üzerinden daha fazla bilgi edinebilirsiniz.
       </p>
 
       <h3>Neden HTML Öğrenmelisiniz?</h3>
 
-      <p>
-        WEB'in temel dilini öğrenmek için sayısız neden mevcuttur. İşte bu
-        sebeplerden 5 tanesi şu şekildedir:
-      </p>
-
-      <!-- HTML'de sırasız bir liste oluşturmak için <ul> etiketi kullanılır. "ul": Unordered List (Sırasız Liste) [PARENT] -->
-
       <ol>
-        <li>Temel WEB geliştirme dilini kullanabilme.</li>
-        <li>
-          Worpress veya Wix gibi araçlara güvenmek yerine güzel WEB sitelerini
-          kendiniz oluştururabilmek için
-        </li>
-        <li>Kapsamlı WEB uygulamaları oluşturmak için</li>
-        <li>Arkadaşlarınızı etkilemek için</li>
-        <li>Eğlenmek için 😃</li>
+        <li>Temel WEB geliştirme dilini kullanabilmek.</li>
+        <li>Kendi WEB sitelerinizi oluşturabilmek.</li>
+        <li>Kapsamlı WEB uygulamaları geliştirebilmek.</li>
+        <li>Arkadaşlarınızı etkilemek 😃</li>
+        <li>Eğlenmek.</li>
       </ol>
     </article>
 
@@ -165,22 +99,29 @@
         <li>
           <img
             src="img/related-1.jpg"
-            alt="Programlama yapan biri."
+            alt="Programlama yapan bir kişi"
             width="75"
-            width="75"
+            height="75"
           />
           <a href="#">WEB Geliştirme Öğrenme Yolları</a>
           <p>Yazar: Jonas Schmedtmann</p>
         </li>
+
         <li>
-          <img src="img/related-2.jpg" alt="Şimşek" width="75" heigth="75" />
+          <img
+            src="img/related-2.jpg"
+            alt="Şimşek görseli"
+            width="75"
+            height="75"
+          />
           <a href="#">CSS'in Gizli Gücü</a>
           <p>Yazar: Jim Dillon</p>
         </li>
+
         <li>
           <img
             src="img/related-3.jpg"
-            alt="Ekranda görünen bazı JavaScript kodları."
+            alt="JavaScript kodları içeren ekran görüntüsü"
             width="75"
             height="75"
           />
@@ -190,6 +131,8 @@
       </ul>
     </aside>
 
-    <footer>Tüm hakları gizlidir &copy; 2023 by Halim Can Ocaklı.</footer>
+    <footer>
+      <p>Tüm hakları gizlidir &copy; 2023 Halim Can Ocaklı.</p>
+    </footer>
   </body>
 </html>
